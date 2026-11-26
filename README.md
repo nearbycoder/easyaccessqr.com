@@ -194,3 +194,7 @@ and [Claude utility](https://mobbin.com/screens/31119433-f7f8-48aa-91a6-cee4d036
 The cleanup unifies shared/workspace light and dark color tokens, removes legacy
 border/shadow overrides, aligns labeled controls, groups related actions, and
 keeps the existing responsive navigation and library layout.
+
+## Production deployment
+
+GitHub verifies changes in CI. A signed push webhook deploys `main` to Coolify.
