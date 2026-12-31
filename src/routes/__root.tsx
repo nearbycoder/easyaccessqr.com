@@ -9,6 +9,7 @@ import {
 } from "@tanstack/react-router";
 import type { TRPCOptionsProxy } from "@trpc/tanstack-react-query";
 import { Toaster } from "@/components/ui/sonner";
+import { VisitCounter } from "@/components/visit-counter";
 import Providers from "@/integrations/tanstack-query/root-provider";
 import type { TRPCRouter } from "@/integrations/trpc/router";
 import { absoluteUrl, buildOgImageUrl, SITE_NAME } from "@/lib/seo";
@@ -329,6 +330,7 @@ function RootDocument({ children }: { children: React.ReactNode }) {
 				{/* biome-ignore lint/security/noDangerouslySetInnerHtml: required to prevent theme flicker on first paint */}
 				<script dangerouslySetInnerHTML={{ __html: themeBootScript }} />
 				<HeadContent />
+				<VisitCounter />
 			</head>
 			<body className="bg-ds-bg text-ds-fg antialiased">
 				{posthogApiKeyValue ? (
