@@ -24,6 +24,7 @@ const sections = [
 		paragraphs: [
 			"We collect account details such as name and email, plus organization membership and role information.",
 			"We also collect QR code metadata, scan activity events, and operational telemetry required to run and secure the platform.",
+			"Page views on our public pages are counted by our own server. That count uses no cookies and stores nothing in your browser.",
 		],
 	},
 	{
